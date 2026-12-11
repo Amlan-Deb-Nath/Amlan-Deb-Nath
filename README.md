@@ -89,10 +89,10 @@ I am a **Mechanical Engineering undergraduate at BUET** (Bangladesh University o
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Amlan-Deb-Nath&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
+ <!-- <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Amlan-Deb-Nath&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amlan-Deb-Nath&theme=dark&hide_border=true&layout=compact" />
 </div>
-
+-->
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amlan-Deb-Nath&theme=dark&hide_border=true" />
 </div>
@@ -103,7 +103,7 @@ I am a **Mechanical Engineering undergraduate at BUET** (Bangladesh University o
 
 ### 🎖️ GitHub Trophies
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amlan-Deb-Nath&theme=dark&no-frame=true&no-bg=true&margin-w=6" />
+<!--  <img src="https://github-profile-trophy.vercel.app/?username=Amlan-Deb-Nath&theme=dark&no-frame=true&no-bg=true&margin-w=6" />  -->
 </div>
 
 ---
