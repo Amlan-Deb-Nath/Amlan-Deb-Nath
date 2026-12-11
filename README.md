@@ -101,12 +101,6 @@ I am a **Mechanical Engineering undergraduate at BUET** (Bangladesh University o
   <img src="https://github-contributor-stats.vercel.app/api?username=Amlan-Deb-Nath&limit=5&theme=dark&hide_border=true&combine_all_yearly_contributions=true" />
 </div>
 
-### 🎖️ GitHub Trophies
-<div align="center">
-<!--  <img src="https://github-profile-trophy.vercel.app/?username=Amlan-Deb-Nath&theme=dark&no-frame=true&no-bg=true&margin-w=6" />  -->
-</div>
-
----
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
